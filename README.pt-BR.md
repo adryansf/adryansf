@@ -10,7 +10,7 @@ Engenheiro de Computação com mais de 4 anos de atuação em desenvolvimento de
 
 ## Contato
 
-[![E-mail](https://img.shields.io/badge/E--mail-adryansfreitas%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:adryansfreitas@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-contato%40adryanfreitas.dev-D14836?style=flat&logo=gmail&logoColor=white)](mailto:contato@adryanfreitas.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Adryan%20Freitas-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adryansf/)
 
 ## Tecnologias

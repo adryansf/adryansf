@@ -10,7 +10,7 @@ Computer Engineer with over four years of experience in software development, ro
 
 ## Get in touch
 
-[![Email](https://img.shields.io/badge/Email-adryansfreitas%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:adryansfreitas@gmail.com)
+[![Email](https://img.shields.io/badge/Email-contato%40adryanfreitas.dev-D14836?style=flat&logo=gmail&logoColor=white)](mailto:contato@adryanfreitas.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Adryan%20Freitas-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adryansf/)
 
 ## Technologies
