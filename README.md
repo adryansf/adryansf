@@ -4,7 +4,9 @@
 
 # Hi, I'm Adryan Freitas 👋
 
-Full-stack web developer and Computer Engineering student interested in building useful, efficient software. I'm currently exploring data science and enjoy collaborating on projects that solve real problems.
+Computer Engineer | Full-Stack Developer | Node.js | React | TypeScript | Python | AI & RPA (Robotic Process Automation)
+
+Computer Engineer with over four years of experience in software development, robotic process automation (RPA), data analysis, and software architecture. I work with TypeScript, Node.js, React, Python, and artificial intelligence to build solutions that streamline processes, improve operational efficiency, and drive business results. I'm motivated by technology, innovation, and continuous learning, and aim to create scalable, intelligent systems with real-world impact.
 
 ## Get in touch
 

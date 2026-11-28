@@ -4,7 +4,9 @@
 
 # Olá, sou Adryan Freitas 👋
 
-Desenvolvedor web full-stack e estudante de Engenharia da Computação, interessado em criar software útil e eficiente. Atualmente estou explorando a área de ciência de dados e gosto de colaborar em projetos que resolvem problemas reais.
+Engenheiro da Computação | Desenvolvedor Full Stack | Node.js | React | TypeScript | Python | IA & RPA (Robotic Process Automation)
+
+Engenheiro de Computação com mais de 4 anos de atuação em desenvolvimento de sistemas, RPA (Robotic Process Automation), análise de dados e arquitetura de software. Trabalho com tecnologias como TypeScript, Node.js, React, Python e Inteligência Artificial, desenvolvendo soluções que otimizam processos, aumentam a eficiência operacional e impulsionam resultados de negócio. Sou movido por tecnologia, inovação e aprendizado contínuo, sempre buscando criar sistemas escaláveis, inteligentes e que geram impacto real.
 
 ## Contato
 
